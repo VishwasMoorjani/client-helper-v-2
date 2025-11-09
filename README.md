@@ -1,4 +1,4 @@
-# Client Helper - Google Sheets (Read-Only)
+# CredSync - Google Sheets (Read-Only)
 
 ### 📌 Overview
 This version connects your extension to a public Google Sheet using Google Apps Script.  
